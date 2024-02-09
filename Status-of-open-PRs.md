@@ -1,5 +1,3 @@
-## Status of open PRs
-
 As of 2024-02-09 I have 92 open PRs - https://github.com/mastodon/mastodon/pulls/mjankowski
 
 ## Small/easy ready for merge
