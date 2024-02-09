@@ -1,8 +1,19 @@
 As of 2024-02-09 I have 92 open PRs - https://github.com/mastodon/mastodon/pulls/mjankowski
 
+## Finishing mini-projects
+
+PRs which are very much along the lines of something which has already been approved/merged before and is just continuing to do more of that:
+
+- Fix remaining haml-lint issues - https://github.com/mastodon/mastodon/pull/28680 - this is the last in a series of a bunch which do basically the same thing.
+- Finish move of api controller to request specs
+  - https://github.com/mastodon/mastodon/pull/28956
+  - https://github.com/mastodon/mastodon/pull/29004
+  - https://github.com/mastodon/mastodon/pull/29006
+
 ## Small/easy ready for merge
 
 PRs which (in my opinion!) are either small/quick improvements, and should be almost entirely unobjectionable, or if there are issues, it's most likely around minor style/naming things which I could quickly incorporate -- or, if they are undesirable for whatever reason, that should be quick to establish and I can close them.
+
 
 - Add normalizes - https://github.com/mastodon/mastodon/pull/27602
 - CLI options checks - https://github.com/mastodon/mastodon/pull/28028
@@ -27,13 +38,8 @@ PRs which (in my opinion!) are either small/quick improvements, and should be al
 - DRY up oauth spec - https://github.com/mastodon/mastodon/pull/28360
 - CLI/domains coverage - https://github.com/mastodon/mastodon/pull/28369
 - Tiny private method pull out - https://github.com/mastodon/mastodon/pull/28475
-- Fix remaining haml-lint issues - https://github.com/mastodon/mastodon/pull/28680
 - Coverage on reporting classes - https://github.com/mastodon/mastodon/pull/28736
 - Route with_options cleanup - https://github.com/mastodon/mastodon/pull/28914
-- Finish move of api controller to request specs
-  - https://github.com/mastodon/mastodon/pull/28956
-  - https://github.com/mastodon/mastodon/pull/29004
-  - https://github.com/mastodon/mastodon/pull/29006
 - Spec lint fixes:
   - https://github.com/mastodon/mastodon/pull/29005
   - https://github.com/mastodon/mastodon/pull/29104
