@@ -28,7 +28,6 @@ PRs which (in my opinion!) are either small/quick improvements, and should be al
   - https://github.com/mastodon/mastodon/pull/28157
   - https://github.com/mastodon/mastodon/pull/28873
   - https://github.com/mastodon/mastodon/pull/28913
-- Add bin/dev - https://github.com/mastodon/mastodon/pull/28242
 - Account concerns (suspension, silence, sensitize)
   - https://github.com/mastodon/mastodon/pull/28351
   - https://github.com/mastodon/mastodon/pull/28865
