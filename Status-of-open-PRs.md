@@ -7,7 +7,6 @@ PRs which are very much along the lines of something which has already been appr
 - Fix remaining haml-lint issues - https://github.com/mastodon/mastodon/pull/28680 - this is the last in a series of a bunch which do basically the same thing.
 - Finish move of api controller to request specs
   - https://github.com/mastodon/mastodon/pull/28956
-  - https://github.com/mastodon/mastodon/pull/29004
   - https://github.com/mastodon/mastodon/pull/29006
 
 ## Small/easy ready for merge
