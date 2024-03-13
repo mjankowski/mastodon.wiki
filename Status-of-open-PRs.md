@@ -1,20 +1,16 @@
-As of 2024-03-03 I have 115 open PRs - https://github.com/mastodon/mastodon/pulls/mjankowski
+As of 2024-03-13 I have 105 open PRs - https://github.com/mastodon/mastodon/pulls/mjankowski
 
 ## Finishing mini-projects
 
 PRs which are very much along the lines of something which has already been approved/merged before and is just continuing to do more of that:
 
 - Fix remaining haml-lint issues - https://github.com/mastodon/mastodon/pull/28680 - this is the last in a series of a bunch which do basically the same thing.
-- Finish move of api controller to request specs
-  - https://github.com/mastodon/mastodon/pull/28956
-  - https://github.com/mastodon/mastodon/pull/29006
 
 ## Small/easy ready for merge
 
 PRs which (in my opinion!) are either small/quick improvements, and should be almost entirely unobjectionable, or if there are issues, it's most likely around minor style/naming things which I could quickly incorporate -- or, if they are undesirable for whatever reason, that should be quick to establish and I can close them.
 
 
-- Add normalizes - https://github.com/mastodon/mastodon/pull/27602
 - CLI options checks - https://github.com/mastodon/mastodon/pull/28028
 - Route cleanup
   - https://github.com/mastodon/mastodon/pull/28104
@@ -26,7 +22,6 @@ PRs which (in my opinion!) are either small/quick improvements, and should be al
   - https://github.com/mastodon/mastodon/pull/28155
   - https://github.com/mastodon/mastodon/pull/28156
   - https://github.com/mastodon/mastodon/pull/28157
-  - https://github.com/mastodon/mastodon/pull/28873
   - https://github.com/mastodon/mastodon/pull/28913
 - Account concerns (suspension, silence, sensitize)
   - https://github.com/mastodon/mastodon/pull/28351
@@ -39,8 +34,6 @@ PRs which (in my opinion!) are either small/quick improvements, and should be al
 - Coverage on reporting classes - https://github.com/mastodon/mastodon/pull/28736
 - Route with_options cleanup - https://github.com/mastodon/mastodon/pull/28914
 - Spec lint fixes:
-  - https://github.com/mastodon/mastodon/pull/29005
-  - https://github.com/mastodon/mastodon/pull/29104
   - Linked PRs from https://github.com/mastodon/mastodon/pull/29139
 
 ## Needs feedback
