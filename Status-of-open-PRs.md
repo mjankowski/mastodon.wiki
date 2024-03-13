@@ -1,4 +1,4 @@
-As of 2024-03-13 I have 105 open PRs - https://github.com/mastodon/mastodon/pulls/mjankowski
+As of 2024-03-13 I have 102 open PRs - https://github.com/mastodon/mastodon/pulls/mjankowski
 
 ## Finishing mini-projects
 
