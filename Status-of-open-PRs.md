@@ -2,37 +2,27 @@ As of 2024-03-14 I have 87 open PRs - https://github.com/mastodon/mastodon/pulls
 
 ## Finishing mini-projects
 
-PRs which are very much along the lines of something which has already been approved/merged before and is just continuing to do more of that:
+More of something that's been approved, wrapping up the pattern:
 
-- Fix remaining haml-lint issues - https://github.com/mastodon/mastodon/pull/28680 - this is the last in a series of a bunch which do basically the same thing.
+- Fix remaining haml-lint issues - https://github.com/mastodon/mastodon/pull/28680 - this is the last in a series of a bunch which do basically the same thing. There are more dependencies of this one.
 
 ## Small/easy ready for merge
 
 PRs which (in my opinion!) are either small/quick improvements, and should be almost entirely unobjectionable, or if there are issues, it's most likely around minor style/naming things which I could quickly incorporate -- or, if they are undesirable for whatever reason, that should be quick to establish and I can close them.
 
-
 - CLI options checks - https://github.com/mastodon/mastodon/pull/28028
-- Route cleanup
-  - https://github.com/mastodon/mastodon/pull/28104
-  - https://github.com/mastodon/mastodon/pull/28107
 - Status associations concern - https://github.com/mastodon/mastodon/pull/28114
-- Misc scopes PRs:
-  - https://github.com/mastodon/mastodon/pull/28144
+- Misc PRs adding simple scopes or using existing scopes:
   - https://github.com/mastodon/mastodon/pull/28147
   - https://github.com/mastodon/mastodon/pull/28155
-  - https://github.com/mastodon/mastodon/pull/28156
-  - https://github.com/mastodon/mastodon/pull/28157
   - https://github.com/mastodon/mastodon/pull/28913
-- Account concerns (suspension, silence, sensitize)
+- Account concerns (suspension, silence, sensitize) - a review on ANY of these would be useful.
   - https://github.com/mastodon/mastodon/pull/28351
   - https://github.com/mastodon/mastodon/pull/28865
   - https://github.com/mastodon/mastodon/pull/28866
 - Format lint fix - https://github.com/mastodon/mastodon/pull/28364
-- DRY up oauth spec - https://github.com/mastodon/mastodon/pull/28360
-- CLI/domains coverage - https://github.com/mastodon/mastodon/pull/28369
 - Tiny private method pull out - https://github.com/mastodon/mastodon/pull/28475
 - Coverage on reporting classes - https://github.com/mastodon/mastodon/pull/28736
-- Route with_options cleanup - https://github.com/mastodon/mastodon/pull/28914
 - Spec lint fixes:
   - Linked PRs from https://github.com/mastodon/mastodon/pull/29139
 
@@ -41,8 +31,6 @@ PRs which (in my opinion!) are either small/quick improvements, and should be al
 Work that is probably close to ready or at least moving in a desired direction, but needs slightly more involved thought and feedback...
 
 - Stoplight - https://github.com/mastodon/mastodon/pull/28366 - ready to go?
-- Simplify FetchLinkCardService - https://github.com/mastodon/mastodon/pull/27784
-- Simplify FetchRemoteStatusService - https://github.com/mastodon/mastodon/pull/27795
 - Add missing indexes - https://github.com/mastodon/mastodon/pull/27461
 - Support `autoload_lib` feature - https://github.com/mastodon/mastodon/pull/27556 - plus linked PRs from there
 - CSP generation improvement - https://github.com/mastodon/mastodon/pull/27650
