@@ -20,7 +20,6 @@ PRs which (in my opinion!) are either small/quick improvements, and should be al
   - https://github.com/mastodon/mastodon/pull/28351
   - https://github.com/mastodon/mastodon/pull/28865
   - https://github.com/mastodon/mastodon/pull/28866
-- Format lint fix - https://github.com/mastodon/mastodon/pull/28364
 - Tiny private method pull out - https://github.com/mastodon/mastodon/pull/28475
 - Coverage on reporting classes - https://github.com/mastodon/mastodon/pull/28736
 - Spec lint fixes:
