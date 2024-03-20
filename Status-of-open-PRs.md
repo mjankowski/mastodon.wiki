@@ -1,19 +1,11 @@
 As of 2024-03-20 I have 80 open PRs - https://github.com/mastodon/mastodon/pulls/mjankowski
 
-## Finishing mini-projects
-
-More of something that's been approved, wrapping up the pattern:
-
-- Fix remaining haml-lint issues - https://github.com/mastodon/mastodon/pull/28680 - this is the last in a series of a bunch which do basically the same thing. There are more dependencies of this one.
-
 ## Small/easy ready for merge
 
 PRs which (in my opinion!) are either small/quick improvements, and should be almost entirely unobjectionable, or if there are issues, it's most likely around minor style/naming things which I could quickly incorporate -- or, if they are undesirable for whatever reason, that should be quick to establish and I can close them.
 
-- CLI options checks - https://github.com/mastodon/mastodon/pull/28028
 - Status associations concern - https://github.com/mastodon/mastodon/pull/28114
 - Misc PRs adding simple scopes or using existing scopes:
-  - https://github.com/mastodon/mastodon/pull/28147
   - https://github.com/mastodon/mastodon/pull/28155
   - https://github.com/mastodon/mastodon/pull/28913
 - Account concerns (suspension, silence, sensitize) - a review on ANY of these would be useful.
