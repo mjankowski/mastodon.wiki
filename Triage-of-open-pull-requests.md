@@ -4,7 +4,7 @@ Here's some self-triage of all those open PRs -- attempting to put this vaguely 
 
 ## New coverage only
 
-PRs which mainly add spec coverage, do not change or refactor existing coverage, do not touch any app code, should be low risk...
+PRs which mainly add spec coverage, do not change or refactor existing coverage (maybe wording/layout changes, but no big shuffles), do not touch any app code, should be low risk...
 
 AccountAlias validations - https://github.com/mastodon/mastodon/pull/31936/files
 
