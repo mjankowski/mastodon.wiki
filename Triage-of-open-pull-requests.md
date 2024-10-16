@@ -25,19 +25,7 @@ Misc worker specs — https://github.com/mastodon/mastodon/pull/32541/files
 
 Mix of cleanup/change/add/rename existing specs, but no changes at all to app...
 
-ProfileStories thing - https://github.com/mastodon/mastodon/pull/31164
-
-*Note validations - https://github.com/mastodon/mastodon/pull/31792/files
-
-Aggregate failures - https://github.com/mastodon/mastodon/pull/32059/files
-
-body_json_types - https://github.com/mastodon/mastodon/pull/32064/files
-
-Ip block validations - https://github.com/mastodon/mastodon/pull/32066/files
-
-Factory reduce - https://github.com/mastodon/mastodon/pull/32311/files
-
-Factory reduce - https://github.com/mastodon/mastodon/pull/32317/files
+### Controller to Request/System conversions
 
 Controller to system convert - https://github.com/mastodon/mastodon/pull/32319/files
 
@@ -47,11 +35,11 @@ Controller to system convert - https://github.com/mastodon/mastodon/pull/32396/f
 
 Controller to system - https://github.com/mastodon/mastodon/pull/32398/files
 
-Move regex specs - https://github.com/mastodon/mastodon/pull/32431/files
-
-Move coverage to match location of functionality https://github.com/mastodon/mastodon/pull/32432/files
-
 Convert controller to request spec - https://github.com/mastodon/mastodon/pull/32449/files
+
+### Model spec validation coverage
+
+Ip block validations - https://github.com/mastodon/mastodon/pull/32066/files
 
 Simplify form/adminsettings spec - https://github.com/mastodon/mastodon/pull/32465/files
 
@@ -60,6 +48,24 @@ Simplify webauthn - https://github.com/mastodon/mastodon/pull/32466/files
 Simplify preview card - https://github.com/mastodon/mastodon/pull/32469/files
 
 Add coverage and simplify validation coverage for account - https://github.com/mastodon/mastodon/pull/32474/files
+
+### Factory reductions
+
+Factory reduce - https://github.com/mastodon/mastodon/pull/32311/files
+
+Factory reduce - https://github.com/mastodon/mastodon/pull/32317/files
+
+### Other
+
+ProfileStories thing - https://github.com/mastodon/mastodon/pull/31164
+
+*Note validations - https://github.com/mastodon/mastodon/pull/31792/files
+
+body_json_types - https://github.com/mastodon/mastodon/pull/32064/files
+
+Move regex specs - https://github.com/mastodon/mastodon/pull/32431/files
+
+Move coverage to match location of functionality https://github.com/mastodon/mastodon/pull/32432/files
 
 Clean up scheduled status spec - https://github.com/mastodon/mastodon/pull/32477/files
 
@@ -80,17 +86,18 @@ Same, domain allow - https://github.com/mastodon/mastodon/pull/32496/files
 
 ## Housekeeping
 
-Non-code tidy up...
+Non-code tidy up or organization stuff...
 
 Rails 7.2 prep - https://github.com/mastodon/mastodon/pull/30579
 
 Bundle version - https://github.com/mastodon/mastodon/pull/31995/files
 
+Aggregate failures - https://github.com/mastodon/mastodon/pull/32059/files
 
 
-## More coverage, some refactor
+## More coverage with SOME refactor
 
-Mostly spec updates/additinos ... but some lightweight refactor to things in app...
+Mostly spec updates/additinos ... but some lightweight app refactor as well...
 
 Tag display name - https://github.com/mastodon/mastodon/pull/31884/files
 
@@ -112,10 +119,9 @@ Web hook coverage, light refactor, maybe bug fix? - https://github.com/mastodon/
 
 
 
-
 ## Simple refactor/extract
 
-Very very lightweight refactor/move/prep type stuff (does touch app)...
+Very very lightweight refactor/move/prep/name type stuff (does touch app)...
 
 Prep for migration concern - https://github.com/mastodon/mastodon/pull/30115 / https://github.com/mastodon/mastodon/pull/30116
 
@@ -133,9 +139,10 @@ Status visibility scopes - https://github.com/mastodon/mastodon/pull/32065/files
 
 CLI shell indent - https://github.com/mastodon/mastodon/pull/31969
 
+
 # Feedback needed
 
-Needs a decision, but maybe that’s an easy decision:
+Needs a decision, but maybe that’s an easy decision?!...
 
 Put log_action after save - https://github.com/mastodon/mastodon/pull/31056/files
 
