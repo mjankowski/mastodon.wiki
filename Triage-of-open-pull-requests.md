@@ -94,6 +94,8 @@ Bundle version - https://github.com/mastodon/mastodon/pull/31995/files
 
 Aggregate failures - https://github.com/mastodon/mastodon/pull/32059/files
 
+Binstubs - https://github.com/mastodon/mastodon/pull/32335
+
 
 ## More coverage with SOME refactor
 
