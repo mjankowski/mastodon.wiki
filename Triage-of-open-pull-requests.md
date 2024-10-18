@@ -148,4 +148,5 @@ Needs a decision, but maybe that’s an easy decision?!...
 
 Put log_action after save - https://github.com/mastodon/mastodon/pull/31056/files
 
+ChangeLog idea - https://github.com/mastodon/mastodon/pull/32563
 
