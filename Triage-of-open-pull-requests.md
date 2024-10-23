@@ -1,17 +1,12 @@
-I have ~150 open PRs. It's really excessive. Someone should put a stop to this.
+Self-triage of my open PRs -- attempting to put this vaguely in order of leverage where we can most quickly get to  reviewable/decidable/mergeable with the least effort. I have purposefully left completely off this list anything which is a feature change, complicated refactor, UI change (even small/simple), experimental/draft/research, etc.
 
-Here's some self-triage of all those open PRs -- attempting to put this vaguely in order of most quickly reviewable/decidable/mergeable. I have purposefully left completely off this list anything which is a feature change, complicated refactor, UI change (even small/simple), experimental/draft, etc.
+## Approved PRs
 
-## New coverage only
-
-PRs which mainly add spec coverage, do not change or refactor existing coverage (maybe wording/layout changes, but no big shuffles), do not touch any app code, should be low risk...
-
-ALL MERGED.
-
+This batch is in review approved state, and in some cases might be mergeable, or in other cases might need feedback - https://github.com/mastodon/mastodon/pulls?q=is%3Aopen+is%3Apr+author%3Amjankowski+review%3Aapproved
 
 ## Coverage cleanup
 
-Mix of cleanup/change/add/rename existing specs, but no changes at all to app...
+Mix of cleanup/change/add/rename to existing specs, but ZERO changes to app code...
 
 ### Controller to Request/System conversions
 
