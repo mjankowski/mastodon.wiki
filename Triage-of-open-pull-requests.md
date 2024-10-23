@@ -6,19 +6,7 @@ Here's some self-triage of all those open PRs -- attempting to put this vaguely 
 
 PRs which mainly add spec coverage, do not change or refactor existing coverage (maybe wording/layout changes, but no big shuffles), do not touch any app code, should be low risk...
 
-AccountAlias validations - https://github.com/mastodon/mastodon/pull/31936/files
-
-Preview endpoint specs - https://github.com/mastodon/mastodon/pull/32303/files
-
-AP Likes/shares specs - https://github.com/mastodon/mastodon/pull/32305/files
-
-Add appeal coverage - https://github.com/mastodon/mastodon/pull/32464/files
-
-Add follow coverage - https://github.com/mastodon/mastodon/pull/32472/files
-
-Add announcement coverage - https://github.com/mastodon/mastodon/pull/32481/files
-
-Misc worker specs — https://github.com/mastodon/mastodon/pull/32541/files
+ALL MERGED.
 
 
 ## Coverage cleanup
