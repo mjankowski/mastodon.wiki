@@ -40,8 +40,6 @@ misc worker spec Factory reduce - https://github.com/mastodon/mastodon/pull/3231
 
 ### Other
 
-ProfileStories thing - https://github.com/mastodon/mastodon/pull/31164
-
 *Note validations - https://github.com/mastodon/mastodon/pull/31792/files
 
 body_json_types - https://github.com/mastodon/mastodon/pull/32064/files
