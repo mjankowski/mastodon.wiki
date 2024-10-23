@@ -34,9 +34,9 @@ Add coverage and simplify validation coverage for account - https://github.com/m
 
 ### Factory reductions
 
-Factory reduce - https://github.com/mastodon/mastodon/pull/32311/files
+move worker Factory reduce - https://github.com/mastodon/mastodon/pull/32311/files
 
-Factory reduce - https://github.com/mastodon/mastodon/pull/32317/files
+misc worker spec Factory reduce - https://github.com/mastodon/mastodon/pull/32317/files
 
 ### Other
 
