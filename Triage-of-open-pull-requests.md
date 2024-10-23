@@ -76,8 +76,6 @@ Same, domain allow - https://github.com/mastodon/mastodon/pull/32496/files
 
 Non-code tidy up or organization stuff...
 
-Rails 7.2 prep - https://github.com/mastodon/mastodon/pull/30579
-
 Bundle version - https://github.com/mastodon/mastodon/pull/31995/files
 
 Aggregate failures - https://github.com/mastodon/mastodon/pull/32059/files
