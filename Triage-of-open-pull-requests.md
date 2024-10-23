@@ -10,15 +10,15 @@ Mix of cleanup/change/add/rename to existing specs, but ZERO changes to app code
 
 ### Controller to Request/System conversions
 
-Controller to system convert - https://github.com/mastodon/mastodon/pull/32319/files
+Settings/profiles Controller to system convert - https://github.com/mastodon/mastodon/pull/32319/files
 
-Controller to system convert - https://github.com/mastodon/mastodon/pull/32322/files
+Settings/verifications Controller to system convert - https://github.com/mastodon/mastodon/pull/32322/files
 
-Controller to system convert - https://github.com/mastodon/mastodon/pull/32396/files
+Settings/preferences/* Controller to system convert - https://github.com/mastodon/mastodon/pull/32396/files
 
-Controller to system - https://github.com/mastodon/mastodon/pull/32398/files
+statuses_cleanup Controller to system - https://github.com/mastodon/mastodon/pull/32398/files
 
-Convert controller to request spec - https://github.com/mastodon/mastodon/pull/32449/files
+statuses/activity Convert controller to request spec - https://github.com/mastodon/mastodon/pull/32449/files
 
 ### Model spec validation coverage
 
