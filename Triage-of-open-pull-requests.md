@@ -1,4 +1,4 @@
-Self-triage of my ~145 open PRs -- attempting to put this vaguely in order of leverage where we can most quickly get to  reviewable/decidable/mergeable with the least effort. I have purposefully left completely off this list anything which is a feature change, complicated refactor, UI change (even small/simple), experimental/draft/research, etc.
+Self-triage of my open PRs -- attempting to put this vaguely in order of leverage where we can most quickly get to  reviewable/decidable/mergeable with the least effort. I have purposefully left completely off this list anything which is a feature change, complicated refactor, UI change (even small/simple), experimental/draft/research, etc.
 
 ## Approved PRs
 
@@ -6,7 +6,7 @@ This batch is in review approved state, and in some cases might be mergeable, or
 
 ## Coverage cleanup
 
-Mix of cleanup/change/add/rename to existing specs, but ZERO changes to app code...
+Mix of cleanup/change/add/rename to existing specs, but ZERO changes to app code.
 
 ### Controller to Request/System conversions
 
