@@ -22,15 +22,9 @@ statuses/activity Convert controller to request spec - https://github.com/mastod
 
 ### Model spec validation coverage
 
-Ip block validations - https://github.com/mastodon/mastodon/pull/32066/files
-
-Simplify form/adminsettings spec - https://github.com/mastodon/mastodon/pull/32465/files
-
 Simplify webauthn - https://github.com/mastodon/mastodon/pull/32466/files
 
 Simplify preview card - https://github.com/mastodon/mastodon/pull/32469/files
-
-Add coverage and simplify validation coverage for account - https://github.com/mastodon/mastodon/pull/32474/files
 
 ### Factory reductions
 
@@ -39,8 +33,6 @@ move worker Factory reduce - https://github.com/mastodon/mastodon/pull/32311/fil
 misc worker spec Factory reduce - https://github.com/mastodon/mastodon/pull/32317/files
 
 ### Other
-
-*Note validations - https://github.com/mastodon/mastodon/pull/31792/files
 
 body_json_types - https://github.com/mastodon/mastodon/pull/32064/files
 
