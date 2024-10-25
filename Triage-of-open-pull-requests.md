@@ -20,11 +20,6 @@ statuses_cleanup Controller to system - https://github.com/mastodon/mastodon/pul
 
 statuses/activity Convert controller to request spec - https://github.com/mastodon/mastodon/pull/32449/files
 
-### Model spec validation coverage
-
-Simplify webauthn - https://github.com/mastodon/mastodon/pull/32466/files
-
-Simplify preview card - https://github.com/mastodon/mastodon/pull/32469/files
 
 ### Factory reductions
 
@@ -38,23 +33,12 @@ body_json_types - https://github.com/mastodon/mastodon/pull/32064/files
 
 Move regex specs - https://github.com/mastodon/mastodon/pull/32431/files
 
-Move coverage to match location of functionality https://github.com/mastodon/mastodon/pull/32432/files
 
 Clean up scheduled status spec - https://github.com/mastodon/mastodon/pull/32477/files
 
 Add/improve report - https://github.com/mastodon/mastodon/pull/32478/files
 
 Custom filter expand/improve - https://github.com/mastodon/mastodon/pull/32479/files
-
-Subject in feed manager spec - https://github.com/mastodon/mastodon/pull/32486/files
-
-establish_policy helper in spec - https://github.com/mastodon/mastodon/pull/32490/files
-
-Validation simplify in account migration - https://github.com/mastodon/mastodon/pull/32494/files
-
-Same, in cleanup policy - https://github.com/mastodon/mastodon/pull/32495/files
-
-Same, domain allow - https://github.com/mastodon/mastodon/pull/32496/files
 
 
 ## Housekeeping
@@ -80,7 +64,6 @@ Add coverage and use `tag.span` - https://github.com/mastodon/mastodon/pull/3240
 
 Organize validation spec, model uniqueness change (maybe bug fix?) - https://github.com/mastodon/mastodon/pull/32470/files
 
-Ip block validation spec, private method extract - https://github.com/mastodon/mastodon/pull/32471/files
 
 Add user coverage, modify update sign in method - https://github.com/mastodon/mastodon/pull/32513/files
 
