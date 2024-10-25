@@ -1,10 +1,10 @@
-Self-triage of my open PRs vaguely in order of leverage where we can most quickly get to  reviewable/decidable/mergeable with the least effort.
+Self-triage of my open PRs vaguely in order of leverage where we can most quickly get to  mergeable with the least effort.
 
 I have purposefully left completely off this list anything which is a feature change, complicated refactor, UI change (even small/simple), experimental/draft/research, etc.
 
 ## Approved PRs
 
-This batch is in review approved state, and in some cases might be mergeable, or in other cases might need feedback - https://github.com/mastodon/mastodon/pulls?q=is%3Aopen+is%3Apr+author%3Amjankowski+review%3Aapproved
+This batch is in review approved state, might be mergeable, or might need feedback - https://github.com/mastodon/mastodon/pulls?q=is%3Aopen+is%3Apr+author%3Amjankowski+review%3Aapproved
 
 ## Coverage cleanup
 
@@ -12,22 +12,22 @@ Mix of cleanup/change/add/rename to existing specs, but ZERO changes to app code
 
 ### Controller to Request/System conversions
 
-Settings/profiles Controller to system convert - https://github.com/mastodon/mastodon/pull/32319/files
+Settings/profiles - https://github.com/mastodon/mastodon/pull/32319/files
 
-Settings/verifications Controller to system convert - https://github.com/mastodon/mastodon/pull/32322/files
+Settings/verifications - https://github.com/mastodon/mastodon/pull/32322/files
 
-Settings/preferences/* Controller to system convert - https://github.com/mastodon/mastodon/pull/32396/files
+Settings/preferences/* - https://github.com/mastodon/mastodon/pull/32396/files
 
-statuses_cleanup Controller to system - https://github.com/mastodon/mastodon/pull/32398/files
+statuses_cleanup - https://github.com/mastodon/mastodon/pull/32398/files
 
-statuses/activity Convert controller to request spec - https://github.com/mastodon/mastodon/pull/32449/files
+statuses/activity - https://github.com/mastodon/mastodon/pull/32449/files
 
 
 ### Factory reductions
 
-move worker Factory reduce - https://github.com/mastodon/mastodon/pull/32311/files
+move worker   - https://github.com/mastodon/mastodon/pull/32311/files
 
-misc worker spec Factory reduce - https://github.com/mastodon/mastodon/pull/32317/files
+misc worker spec   - https://github.com/mastodon/mastodon/pull/32317/files
 
 ### Other
 
@@ -35,13 +35,11 @@ body_json_types - https://github.com/mastodon/mastodon/pull/32064/files
 
 Move regex specs - https://github.com/mastodon/mastodon/pull/32431/files
 
-
 Clean up scheduled status spec - https://github.com/mastodon/mastodon/pull/32477/files
 
 Add/improve report - https://github.com/mastodon/mastodon/pull/32478/files
 
 Custom filter expand/improve - https://github.com/mastodon/mastodon/pull/32479/files
-
 
 ## Housekeeping
 
@@ -50,7 +48,6 @@ Non-code tidy up or organization stuff...
 Aggregate failures - https://github.com/mastodon/mastodon/pull/32059/files
 
 Binstubs - https://github.com/mastodon/mastodon/pull/32335
-
 
 ## More coverage with SOME refactor
 
@@ -66,18 +63,15 @@ Add coverage and use `tag.span` - https://github.com/mastodon/mastodon/pull/3240
 
 Organize validation spec, model uniqueness change (maybe bug fix?) - https://github.com/mastodon/mastodon/pull/32470/files
 
-
 Add user coverage, modify update sign in method - https://github.com/mastodon/mastodon/pull/32513/files
 
 Account pin improve - https://github.com/mastodon/mastodon/pull/32515/files
 
 Web hook coverage, light refactor, maybe bug fix? - https://github.com/mastodon/mastodon/pull/32516/files
 
-
-
 ## Simple refactor/extract
 
-Very very lightweight refactor/move/prep/name type stuff (does touch app)...
+Very lightweight refactor/move/prep/name type stuff (does touch app)...
 
 Prep for migration concern - https://github.com/mastodon/mastodon/pull/30115 / https://github.com/mastodon/mastodon/pull/30116
 
@@ -94,7 +88,6 @@ EmailDomainBlock scopes - https://github.com/mastodon/mastodon/pull/31968/files
 Status visibility scopes - https://github.com/mastodon/mastodon/pull/32065/files
 
 CLI shell indent - https://github.com/mastodon/mastodon/pull/31969
-
 
 # Feedback needed
 
