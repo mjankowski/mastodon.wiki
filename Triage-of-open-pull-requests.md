@@ -1,10 +1,8 @@
-Self-triage of my open PRs vaguely in order of leverage where we can most quickly get to  mergeable with the least effort.
-
-I have purposefully left completely off this list anything which is a feature change, complicated refactor, UI change (even small/simple), experimental/draft/research, etc.
+Open PRs vaguely in order of leverage where we can most quickly get to  mergeable with the least effort.
 
 ## Approved PRs
 
-This batch is in review approved state, might be mergeable, or might need feedback - https://github.com/mastodon/mastodon/pulls?q=is%3Aopen+is%3Apr+author%3Amjankowski+review%3Aapproved
+In review approved state, might be mergeable, or might need feedback - https://github.com/mastodon/mastodon/pulls?q=is%3Aopen+is%3Apr+author%3Amjankowski+review%3Aapproved
 
 ## Coverage cleanup
 
