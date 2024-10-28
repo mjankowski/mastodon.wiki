@@ -83,3 +83,11 @@ Needs a decision, but maybe that’s an easy decision?!...
 - Put `log_action` after save - https://github.com/mastodon/mastodon/pull/31056/files
 - ChangeLog pruning idea - https://github.com/mastodon/mastodon/pull/32563
 - Olde mailer images - https://github.com/mastodon/mastodon/pull/32088
+- Standard base config idea? - https://github.com/mastodon/mastodon/pull/30830
+
+# Style project
+
+Ongoing campaign to destroy the rubocop todo file, and/or otherwise keep cleaning up those metrics...
+
+- Fix rails reversible migration - https://github.com/mastodon/mastodon/pull/30834
+- Fix rails three state boolean - https://github.com/mastodon/mastodon/pull/30844
