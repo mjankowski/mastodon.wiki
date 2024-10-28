@@ -76,13 +76,25 @@ Status visibility scopes - https://github.com/mastodon/mastodon/pull/32065/files
 
 CLI shell indent - https://github.com/mastodon/mastodon/pull/31969
 
+# Removals
+
+Remove/delete various old/unused/deprecated/etc code...
+
+- embed things - https://github.com/mastodon/mastodon/pull/32419
+- imagemagick - https://github.com/mastodon/mastodon/pull/32330
+- cookie rotator - https://github.com/mastodon/mastodon/pull/32289
+- unused css - https://github.com/mastodon/mastodon/pull/32183
+- old mailer images - https://github.com/mastodon/mastodon/pull/32088
+- settings columns - https://github.com/mastodon/mastodon/pull/31971
+- body class - https://github.com/mastodon/mastodon/pull/31842
+- import model - https://github.com/mastodon/mastodon/pull/30345
+
 # Feedback needed
 
 Needs a decision, but maybe that’s an easy decision?!...
 
 - Put `log_action` after save - https://github.com/mastodon/mastodon/pull/31056/files
 - ChangeLog pruning idea - https://github.com/mastodon/mastodon/pull/32563
-- Olde mailer images - https://github.com/mastodon/mastodon/pull/32088
 - Standard base config idea? - https://github.com/mastodon/mastodon/pull/30830
 
 # Style project
