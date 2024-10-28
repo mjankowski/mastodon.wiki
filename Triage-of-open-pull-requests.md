@@ -36,45 +36,31 @@ Non-code tidy up or organization stuff...
 - Aggregate failures globally - https://github.com/mastodon/mastodon/pull/32059/files
 - Improve binstubs - https://github.com/mastodon/mastodon/pull/32335
 
-## More coverage with SOME refactor
+## More coverage with small refactor
 
-Mostly spec updates/additinos ... but some lightweight app refactor as well...
+Mostly spec updates/additions ... but some lightweight app refactor as well...
 
-Tag display name - https://github.com/mastodon/mastodon/pull/31884/files
-
-AccountPin - https://github.com/mastodon/mastodon/pull/31935/files
-
-Controller to system convert, lightweight association refactor - https://github.com/mastodon/mastodon/pull/32318/files
-
-Add coverage and use `tag.span` - https://github.com/mastodon/mastodon/pull/32405/files
-
-Organize validation spec, model uniqueness change (maybe bug fix?) - https://github.com/mastodon/mastodon/pull/32470/files
-
-Add user coverage, modify update sign in method - https://github.com/mastodon/mastodon/pull/32513/files
-
-Account pin improve - https://github.com/mastodon/mastodon/pull/32515/files
-
-Web hook coverage, light refactor, maybe bug fix? - https://github.com/mastodon/mastodon/pull/32516/files
+- Tag display name - https://github.com/mastodon/mastodon/pull/31884/files
+- AccountPin - https://github.com/mastodon/mastodon/pull/31935/files
+- Controller to system convert, lightweight association refactor - https://github.com/mastodon/mastodon/pull/32318/files
+- Add coverage and use `tag.span` - https://github.com/mastodon/mastodon/pull/32405/files
+- Organize validation spec, model uniqueness change (maybe bug fix?) - https://github.com/mastodon/mastodon/pull/32470/files
+- Add user coverage, modify update sign in method - https://github.com/mastodon/mastodon/pull/32513/files
+- Account pin improve - https://github.com/mastodon/mastodon/pull/32515/files
+- Web hook coverage, light refactor, maybe bug fix? - https://github.com/mastodon/mastodon/pull/32516/files
 
 ## Simple refactor/extract
 
 Very lightweight refactor/move/prep/name type stuff (does touch app)...
 
-Prep for migration concern - https://github.com/mastodon/mastodon/pull/30115 / https://github.com/mastodon/mastodon/pull/30116
-
-Use `with_options` - https://github.com/mastodon/mastodon/pull/30847/files
-
-Ip block enum scopes - https://github.com/mastodon/mastodon/pull/31210/files
-
-Move constant to better home - https://github.com/mastodon/mastodon/pull/31217/files
-
-Announcement scopes - https://github.com/mastodon/mastodon/pull/31823/files
-
-EmailDomainBlock scopes - https://github.com/mastodon/mastodon/pull/31968/files
-
-Status visibility scopes - https://github.com/mastodon/mastodon/pull/32065/files
-
-CLI shell indent - https://github.com/mastodon/mastodon/pull/31969
+- Prep for migration concern - https://github.com/mastodon/mastodon/pull/30115 / https://github.com/mastodon/mastodon/pull/30116
+- Use `with_options` - https://github.com/mastodon/mastodon/pull/30847/files
+- Ip block enum scopes - https://github.com/mastodon/mastodon/pull/31210/files
+- Move constant to better home - https://github.com/mastodon/mastodon/pull/31217/files
+- Announcement scopes - https://github.com/mastodon/mastodon/pull/31823/files
+- EmailDomainBlock scopes - https://github.com/mastodon/mastodon/pull/31968/files
+- Status visibility scopes - https://github.com/mastodon/mastodon/pull/32065/files
+- CLI shell indent - https://github.com/mastodon/mastodon/pull/31969
 
 # Removals
 
