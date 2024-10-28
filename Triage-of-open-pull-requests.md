@@ -10,42 +10,31 @@ Mix of cleanup/change/add/rename to existing specs, but ZERO changes to app code
 
 ### Controller to Request/System conversions
 
-Settings/profiles - https://github.com/mastodon/mastodon/pull/32319/files
-
-Settings/verifications - https://github.com/mastodon/mastodon/pull/32322/files
-
-Settings/preferences/* - https://github.com/mastodon/mastodon/pull/32396/files
-
-statuses_cleanup - https://github.com/mastodon/mastodon/pull/32398/files
-
-statuses/activity - https://github.com/mastodon/mastodon/pull/32449/files
-
+- settings/profiles - https://github.com/mastodon/mastodon/pull/32319/files
+- settings/verifications - https://github.com/mastodon/mastodon/pull/32322/files
+- ettings/preferences/* - https://github.com/mastodon/mastodon/pull/32396/files
+- statuses_cleanup - https://github.com/mastodon/mastodon/pull/32398/files
+- statuses/activity - https://github.com/mastodon/mastodon/pull/32449/files
 
 ### Factory reductions
 
-move worker   - https://github.com/mastodon/mastodon/pull/32311/files
-
-misc worker spec   - https://github.com/mastodon/mastodon/pull/32317/files
+- move worker   - https://github.com/mastodon/mastodon/pull/32311/files
+- misc worker spec   - https://github.com/mastodon/mastodon/pull/32317/files
 
 ### Other
 
-body_json_types - https://github.com/mastodon/mastodon/pull/32064/files
-
-Move regex specs - https://github.com/mastodon/mastodon/pull/32431/files
-
-Clean up scheduled status spec - https://github.com/mastodon/mastodon/pull/32477/files
-
-Add/improve report - https://github.com/mastodon/mastodon/pull/32478/files
-
-Custom filter expand/improve - https://github.com/mastodon/mastodon/pull/32479/files
+- body_json_types - https://github.com/mastodon/mastodon/pull/32064/files
+- Move regex specs - https://github.com/mastodon/mastodon/pull/32431/files
+- Clean up scheduled status spec - https://github.com/mastodon/mastodon/pull/32477/files
+- Add/improve report - https://github.com/mastodon/mastodon/pull/32478/files
+- Custom filter expand/improve - https://github.com/mastodon/mastodon/pull/32479/files
 
 ## Housekeeping
 
 Non-code tidy up or organization stuff...
 
-Aggregate failures - https://github.com/mastodon/mastodon/pull/32059/files
-
-Binstubs - https://github.com/mastodon/mastodon/pull/32335
+- Aggregate failures globally - https://github.com/mastodon/mastodon/pull/32059/files
+- Improve binstubs - https://github.com/mastodon/mastodon/pull/32335
 
 ## More coverage with SOME refactor
 
@@ -91,7 +80,6 @@ CLI shell indent - https://github.com/mastodon/mastodon/pull/31969
 
 Needs a decision, but maybe that’s an easy decision?!...
 
-Put log_action after save - https://github.com/mastodon/mastodon/pull/31056/files
-
-ChangeLog idea - https://github.com/mastodon/mastodon/pull/32563
+- Put `log_action` after save - https://github.com/mastodon/mastodon/pull/31056/files
+- ChangeLog pruning idea - https://github.com/mastodon/mastodon/pull/32563
 
