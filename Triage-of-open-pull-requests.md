@@ -1,12 +1,12 @@
 Open PRs vaguely in order of leverage where we can most quickly get to  mergeable with the least effort.
 
-## Approved PRs
+## 🧸 Approved PRs
 
-In review approved state, might be mergeable, or might need feedback - https://github.com/mastodon/mastodon/pulls?q=is%3Aopen+is%3Apr+author%3Amjankowski+review%3Aapproved
+Some PRs [in review approved state](https://github.com/mastodon/mastodon/pulls?q=is%3Aopen+is%3Apr+author%3Amjankowski+review%3Aapproved) -- might be mergeable, or might need feedback.
 
-## Coverage cleanup
+## 🧸 Coverage cleanup
 
-Mix of cleanup/change/add/rename to existing specs, but ZERO changes to app code.
+Mix of cleanup/change/add/rename to existing specs, but no changes to any app code.
 
 ### Controller to Request/System conversions
 
@@ -29,14 +29,14 @@ Mix of cleanup/change/add/rename to existing specs, but ZERO changes to app code
 - Add/improve report - https://github.com/mastodon/mastodon/pull/32478/files
 - Custom filter expand/improve - https://github.com/mastodon/mastodon/pull/32479/files
 
-## Housekeeping
+## 🧸 Housekeeping
 
 Non-code tidy up or organization stuff...
 
 - Aggregate failures globally - https://github.com/mastodon/mastodon/pull/32059/files
 - Improve binstubs - https://github.com/mastodon/mastodon/pull/32335
 
-## More coverage with small refactor
+## 🧸 More coverage with small refactor
 
 Mostly spec updates/additions ... but some lightweight app refactor as well...
 
@@ -49,7 +49,7 @@ Mostly spec updates/additions ... but some lightweight app refactor as well...
 - Account pin improve - https://github.com/mastodon/mastodon/pull/32515/files
 - Web hook coverage, light refactor, maybe bug fix? - https://github.com/mastodon/mastodon/pull/32516/files
 
-## Simple refactor/extract
+## 🧸 Simple refactor/extract
 
 Very lightweight refactor/move/prep/name type stuff (does touch app)...
 
@@ -62,7 +62,7 @@ Very lightweight refactor/move/prep/name type stuff (does touch app)...
 - Status visibility scopes - https://github.com/mastodon/mastodon/pull/32065/files
 - CLI shell indent - https://github.com/mastodon/mastodon/pull/31969
 
-# Removals
+## 🧸 Removals
 
 Remove/delete various old/unused/deprecated/etc code...
 
@@ -75,7 +75,7 @@ Remove/delete various old/unused/deprecated/etc code...
 - body class - https://github.com/mastodon/mastodon/pull/31842
 - import model - https://github.com/mastodon/mastodon/pull/30345
 
-# Feedback needed
+## 🧸 Feedback needed
 
 Needs a decision, but maybe that’s an easy decision?!...
 
@@ -83,7 +83,7 @@ Needs a decision, but maybe that’s an easy decision?!...
 - ChangeLog pruning idea - https://github.com/mastodon/mastodon/pull/32563
 - Standard base config idea? - https://github.com/mastodon/mastodon/pull/30830
 
-# Style project
+## 🧸 Style project
 
 Ongoing campaign to destroy the rubocop todo file, and/or otherwise keep cleaning up those metrics...
 
