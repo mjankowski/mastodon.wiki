@@ -8,18 +8,8 @@ Some PRs [in review approved state](https://github.com/mastodon/mastodon/pulls?q
 
 Mix of cleanup/change/add/rename to existing specs, but no changes to any app code.
 
-### Controller to Request/System conversions
-
-- settings/profiles - https://github.com/mastodon/mastodon/pull/32319/files
-- settings/verifications - https://github.com/mastodon/mastodon/pull/32322/files
-- ettings/preferences/* - https://github.com/mastodon/mastodon/pull/32396/files
-- statuses_cleanup - https://github.com/mastodon/mastodon/pull/32398/files
-- statuses/activity - https://github.com/mastodon/mastodon/pull/32449/files
-
-### Factory reductions
-
-- move worker   - https://github.com/mastodon/mastodon/pull/32311/files
-- misc worker spec   - https://github.com/mastodon/mastodon/pull/32317/files
+- Controller spec conversions to either request/system specs, along the lines of previous PRs -- [settings/profiles](https://github.com/mastodon/mastodon/pull/32319), [settings/verifications](https://github.com/mastodon/mastodon/pull/32322), [settings/preferences/*](https://github.com/mastodon/mastodon/pull/32396), [statuses_cleanup](https://github.com/mastodon/mastodon/pull/32398), [statuses/activity](https://github.com/mastodon/mastodon/pull/32449)
+- Factory reductions, similar to previous -- [move worker](https://github.com/mastodon/mastodon/pull/32311), [misc worker specs](https://github.com/mastodon/mastodon/pull/32317)
 
 ### Other
 
@@ -87,5 +77,4 @@ Needs a decision, but maybe that’s an easy decision?!...
 
 Ongoing campaign to destroy the rubocop todo file, and/or otherwise keep cleaning up those metrics...
 
-- Fix rails reversible migration - https://github.com/mastodon/mastodon/pull/30834
-- Fix rails three state boolean - https://github.com/mastodon/mastodon/pull/30844
+- Activate accidentally disabled cops -- [rails reversible migration](https://github.com/mastodon/mastodon/pull), [rails three state boolean](https://github.com/mastodon/mastodon/pull/30844)
