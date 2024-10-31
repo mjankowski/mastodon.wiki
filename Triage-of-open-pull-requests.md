@@ -10,14 +10,12 @@ Mix of cleanup/change/add/rename to existing specs, but no changes to any app co
 
 - Controller spec conversions to either request/system specs, along the lines of previous PRs -- [settings/profiles](https://github.com/mastodon/mastodon/pull/32319), [settings/verifications](https://github.com/mastodon/mastodon/pull/32322), [settings/preferences/*](https://github.com/mastodon/mastodon/pull/32396), [statuses_cleanup](https://github.com/mastodon/mastodon/pull/32398), [statuses/activity](https://github.com/mastodon/mastodon/pull/32449)
 - Factory reductions, similar to previous -- [move worker](https://github.com/mastodon/mastodon/pull/32311), [misc worker specs](https://github.com/mastodon/mastodon/pull/32317)
-
-### Other
-
-- body_json_types - https://github.com/mastodon/mastodon/pull/32064/files
-- Move regex specs - https://github.com/mastodon/mastodon/pull/32431/files
-- Clean up scheduled status spec - https://github.com/mastodon/mastodon/pull/32477/files
-- Add/improve report - https://github.com/mastodon/mastodon/pull/32478/files
-- Custom filter expand/improve - https://github.com/mastodon/mastodon/pull/32479/files
+- Misc other...
+  - body_json_types - https://github.com/mastodon/mastodon/pull/32064/files
+  - Move regex specs - https://github.com/mastodon/mastodon/pull/32431/files
+  - Clean up scheduled status spec - https://github.com/mastodon/mastodon/pull/32477/files
+  - Add/improve report - https://github.com/mastodon/mastodon/pull/32478/files
+  - Custom filter expand/improve - https://github.com/mastodon/mastodon/pull/32479/files
 
 ## ⚽️ Housekeeping
 
