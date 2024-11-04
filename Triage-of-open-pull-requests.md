@@ -56,7 +56,6 @@ Remove/delete various old/unused/deprecated/etc code...
 
 - embed things - https://github.com/mastodon/mastodon/pull/32419
 - imagemagick - https://github.com/mastodon/mastodon/pull/32330
-- cookie rotator - https://github.com/mastodon/mastodon/pull/32289
 - unused css - https://github.com/mastodon/mastodon/pull/32183
 - old mailer images - https://github.com/mastodon/mastodon/pull/32088
 - settings columns - https://github.com/mastodon/mastodon/pull/31971
