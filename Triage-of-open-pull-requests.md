@@ -76,4 +76,8 @@ Ongoing campaign to destroy the rubocop todo file, and/or otherwise keep cleanin
 
 - Activate accidentally disabled cops -- [rails reversible migration](https://github.com/mastodon/mastodon/pull), [rails three state boolean](https://github.com/mastodon/mastodon/pull/30844)
 
-![icegif-245](https://github.com/user-attachments/assets/b4524c6f-05a0-41a5-a069-fa961dfae3ff)
+## Extras at the bottom of this page just for run
+
+|Image|Definition|
+|-----|----------|
+|![icegif-245](https://github.com/user-attachments/assets/b4524c6f-05a0-41a5-a069-fa961dfae3ff)|Elephant Tire|
