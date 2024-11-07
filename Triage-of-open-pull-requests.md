@@ -2,11 +2,11 @@ Open PRs vaguely in order of leverage where we can most quickly get to  mergeabl
 
 ## 🧸 Approved PRs
 
-Some PRs [in review approved state](https://github.com/mastodon/mastodon/pulls?q=is%3Aopen+is%3Apr+author%3Amjankowski+review%3Aapproved) -- might be mergeable, or might need feedback.
+Some PRs [in review approved state](https://github.com/mastodon/mastodon/pulls?q=is%3Aopen+is%3Apr+author%3Amjankowski+review%3Aapproved) -- might be mergeable, or might need feedback. Nice!
 
 ## 😻 Coverage cleanup
 
-Mix of cleanup/change/add/rename to existing specs, but no changes to any app code.
+Mix of cleanup/change/add/rename to existing specs, but no changes to any app code. Yeah!
 
 - Controller spec conversions to either request/system specs, along the lines of previous PRs -- [settings/profiles](https://github.com/mastodon/mastodon/pull/32319), [settings/verifications](https://github.com/mastodon/mastodon/pull/32322), [settings/preferences/*](https://github.com/mastodon/mastodon/pull/32396), [statuses_cleanup](https://github.com/mastodon/mastodon/pull/32398), [statuses/activity](https://github.com/mastodon/mastodon/pull/32449)
 - Factory reductions, similar to previous -- [move worker](https://github.com/mastodon/mastodon/pull/32311), [misc worker specs](https://github.com/mastodon/mastodon/pull/32317)
@@ -19,14 +19,14 @@ Mix of cleanup/change/add/rename to existing specs, but no changes to any app co
 
 ## ⚽️ Housekeeping
 
-Non-code tidy up or organization stuff...
+Non-code tidy up or organization stuff. Woo Hoo!
 
 - Aggregate failures globally - https://github.com/mastodon/mastodon/pull/32059/files
 - Improve binstubs - https://github.com/mastodon/mastodon/pull/32335
 
 ## 🐷 More coverage with small refactor
 
-Mostly spec updates/additions ... but some lightweight app refactor as well...
+Mostly spec updates/additions ... but some lightweight app refactor as well. Blazzamo!
 
 - Tag display name - https://github.com/mastodon/mastodon/pull/31884/files
 - AccountPin - https://github.com/mastodon/mastodon/pull/31935/files
@@ -38,7 +38,7 @@ Mostly spec updates/additions ... but some lightweight app refactor as well...
 
 ## 🐳 Simple refactor/extract
 
-Very lightweight refactor/move/prep/name type stuff (does touch app)...
+Very lightweight refactor/move/prep/name type stuff (does touch app). Christmas Canaries!
 
 - Prep for migration concern - https://github.com/mastodon/mastodon/pull/30115 / https://github.com/mastodon/mastodon/pull/30116
 - Ip block enum scopes - https://github.com/mastodon/mastodon/pull/31210/files
@@ -46,7 +46,7 @@ Very lightweight refactor/move/prep/name type stuff (does touch app)...
 
 ## 🌝 Removals
 
-Remove/delete various old/unused/deprecated/etc code...
+Remove/delete various old/unused/deprecated/etc code. Glorp!
 
 - embed things - https://github.com/mastodon/mastodon/pull/32419
 - imagemagick - https://github.com/mastodon/mastodon/pull/32330
@@ -58,7 +58,7 @@ Remove/delete various old/unused/deprecated/etc code...
 
 ## 🫒 Feedback needed
 
-Needs a decision, but maybe that’s an easy decision?!...
+Needs a decision, but maybe that’s an easy decision?! Yooboozooo!
 
 - Put `log_action` after save - https://github.com/mastodon/mastodon/pull/31056/files
 - ChangeLog pruning idea - https://github.com/mastodon/mastodon/pull/32563
@@ -66,7 +66,7 @@ Needs a decision, but maybe that’s an easy decision?!...
 
 ## 🥂 Style project
 
-Ongoing campaign to destroy the rubocop todo file, and/or otherwise keep cleaning up those metrics...
+Ongoing campaign to destroy the rubocop todo file, and/or otherwise keep cleaning up those metrics. Dang!
 
 - Activate accidentally disabled cops -- [rails reversible migration](https://github.com/mastodon/mastodon/pull/30834), [rails three state boolean](https://github.com/mastodon/mastodon/pull/30844)
 
