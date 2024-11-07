@@ -34,7 +34,6 @@ Mostly spec updates/additions ... but some lightweight app refactor as well...
 - Add coverage and use `tag.span` - https://github.com/mastodon/mastodon/pull/32405/files
 - Organize validation spec, model uniqueness change (maybe bug fix?) - https://github.com/mastodon/mastodon/pull/32470/files
 - Add user coverage, modify update sign in method - https://github.com/mastodon/mastodon/pull/32513/files
-- Account pin improve - https://github.com/mastodon/mastodon/pull/32515/files
 - Web hook coverage, light refactor, maybe bug fix? - https://github.com/mastodon/mastodon/pull/32516/files
 
 ## 🐳 Simple refactor/extract
