@@ -41,7 +41,6 @@ Mostly spec updates/additions ... but some lightweight app refactor as well. Bla
 Very lightweight refactor/move/prep/name type stuff (does touch app). Christmas Canaries!
 
 - Prep for migration concern - https://github.com/mastodon/mastodon/pull/30115 / https://github.com/mastodon/mastodon/pull/30116
-- Ip block enum scopes - https://github.com/mastodon/mastodon/pull/31210/files
 - Announcement scopes - https://github.com/mastodon/mastodon/pull/31823/files
 
 ## 🌝 Removals
