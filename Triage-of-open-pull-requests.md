@@ -47,7 +47,6 @@ Very lightweight refactor/move/prep/name type stuff (does touch app). Christmas 
 
 Remove/delete various old/unused/deprecated/etc code. Glorp!
 
-- embed things - https://github.com/mastodon/mastodon/pull/32419
 - imagemagick - https://github.com/mastodon/mastodon/pull/32330
 - unused css - https://github.com/mastodon/mastodon/pull/32183
 - old mailer images - https://github.com/mastodon/mastodon/pull/32088
