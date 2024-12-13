@@ -1,4 +1,4 @@
-## PRs which should be relatively easy to quickly merge or close:
+## Top-10 pull requests which should be relatively easy to quickly merge or close:
 
 1. CI workflow dependency - https://github.com/mastodon/mastodon/pull/30817
 1. Small rubocop todo resolution (wordwrap) - https://github.com/mastodon/mastodon/pull/28034
@@ -11,3 +11,5 @@
 1. Language/ISO - https://github.com/mastodon/mastodon/pull/27724 / https://github.com/mastodon/mastodon/pull/31134
 1. Add enum validation - https://github.com/mastodon/mastodon/pull/29158 / https://github.com/mastodon/mastodon/pull/29308
 
+
+![Ucqr](https://github.com/user-attachments/assets/24188fe8-8f62-446c-a1fe-651e5df77cac)
