@@ -31,3 +31,6 @@ https://github.com/user-attachments/assets/ccf86e22-38ad-4547-9298-b1fc70eac950
 
 ![giphy](https://github.com/user-attachments/assets/67eb3b57-9c3e-4106-81a5-3a6cc5f2793b)
 
+![kristigocouple2024](https://github.com/user-attachments/assets/72eafb68-bb60-405b-9044-6140efb95aca)
+
+
