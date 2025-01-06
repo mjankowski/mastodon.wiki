@@ -1,4 +1,4 @@
-## Top-10 pull requests which should be relatively easy to quickly merge or close:
+## Requests to pull that should be relatively easy to quickly merge or close...
 
 1. CI workflow dependency - https://github.com/mastodon/mastodon/pull/30817
 1. Small rubocop todo resolution (wordwrap) - https://github.com/mastodon/mastodon/pull/28034
