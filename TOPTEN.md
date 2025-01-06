@@ -33,4 +33,5 @@ https://github.com/user-attachments/assets/ccf86e22-38ad-4547-9298-b1fc70eac950
 
 ![kristigocouple2024](https://github.com/user-attachments/assets/72eafb68-bb60-405b-9044-6140efb95aca)
 
+![nyan-cat](https://github.com/user-attachments/assets/6792f13e-e877-40bf-89cd-11482b1bba9c)
 
