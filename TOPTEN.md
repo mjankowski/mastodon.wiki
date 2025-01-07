@@ -1,15 +1,15 @@
 ## Requests to pull that should be relatively easy to quickly merge or close...
 
-1. CI workflow dependency - https://github.com/mastodon/mastodon/pull/30817
-1. Small rubocop todo resolution (wordwrap) - https://github.com/mastodon/mastodon/pull/28034
-1. File name/case lint - https://github.com/mastodon/mastodon/pull/29768
-1. Bedazzle the readme - https://github.com/mastodon/mastodon/pull/32143
-1. Eyeball swap - https://github.com/mastodon/mastodon/pull/22301
-1. Rainbow domains - https://github.com/mastodon/mastodon/pull/25890
-1. Media prefs ordering - https://github.com/mastodon/mastodon/pull/26552
-1. Copy change on migration warning - https://github.com/mastodon/mastodon/pull/20387
-1. Language/ISO - https://github.com/mastodon/mastodon/pull/27724 / https://github.com/mastodon/mastodon/pull/31134
-1. Add enum validation - https://github.com/mastodon/mastodon/pull/29158 / https://github.com/mastodon/mastodon/pull/29308
+1. 😘 CI workflow dependency - https://github.com/mastodon/mastodon/pull/30817
+1. 🐒 Small rubocop todo resolution (wordwrap) - https://github.com/mastodon/mastodon/pull/28034
+1. 🐺 File name/case lint - https://github.com/mastodon/mastodon/pull/29768
+1. 🫛 Bedazzle the readme - https://github.com/mastodon/mastodon/pull/32143
+1. 🧘🏼 Eyeball swap - https://github.com/mastodon/mastodon/pull/22301
+1. 🥇 Rainbow domains - https://github.com/mastodon/mastodon/pull/25890
+1. 🏵️ Media prefs ordering - https://github.com/mastodon/mastodon/pull/26552
+1. 🔋 Copy change on migration warning - https://github.com/mastodon/mastodon/pull/20387
+1. 📖 Language/ISO - https://github.com/mastodon/mastodon/pull/27724 / https://github.com/mastodon/mastodon/pull/31134
+1. ❤️‍🩹 Add enum validation - https://github.com/mastodon/mastodon/pull/29158 / https://github.com/mastodon/mastodon/pull/29308
 
 ## Short animated films
 
