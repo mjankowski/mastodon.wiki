@@ -3,7 +3,7 @@
 1. ~~😘 CI workflow dependency - https://github.com/mastodon/mastodon/pull/30817~~
 1. 🐒 Small rubocop todo resolution (wordwrap) - https://github.com/mastodon/mastodon/pull/28034
 1. 🐺 File name/case lint - https://github.com/mastodon/mastodon/pull/29768
-1. 🫛 Bedazzle the readme - https://github.com/mastodon/mastodon/pull/32143
+1. ~~🫛 Bedazzle the readme - https://github.com/mastodon/mastodon/pull/32143~~
 1. 🧘🏼 Eyeball swap - https://github.com/mastodon/mastodon/pull/22301
 1. 🥇 Rainbow domains - https://github.com/mastodon/mastodon/pull/25890
 1. 🏵️ Media prefs ordering - https://github.com/mastodon/mastodon/pull/26552
