@@ -9,7 +9,7 @@
 1. 🏵️ Media prefs ordering - https://github.com/mastodon/mastodon/pull/26552
 1. 🔋 Copy change on migration warning - https://github.com/mastodon/mastodon/pull/20387
 1. 📖 Language/ISO - https://github.com/mastodon/mastodon/pull/27724 / https://github.com/mastodon/mastodon/pull/31134
-1. ❤️‍🩹 Add enum validation - https://github.com/mastodon/mastodon/pull/29158 / https://github.com/mastodon/mastodon/pull/29308
+1. ❤️‍🩹 Add enum validation - https://github.com/mastodon/mastodon/pull/29158 / ~~https://github.com/mastodon/mastodon/pull/29308~~
 
 ## Short animated films
 
