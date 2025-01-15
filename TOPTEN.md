@@ -1,7 +1,7 @@
 ## Requests to pull that should be relatively easy to quickly merge or close...
 
 1. ~~😘 CI workflow dependency - https://github.com/mastodon/mastodon/pull/30817~~
-1. 🐒 Small rubocop todo resolution for Style/WordArray - https://github.com/mastodon/mastodon/pull/28034
+1. ~~🐒 Small rubocop todo resolution for Style/WordArray - https://github.com/mastodon/mastodon/pull/28034~~
 1. ~~🐺 File name/case lint - https://github.com/mastodon/mastodon/pull/29768~~
 1. ~~🫛 Bedazzle the readme - https://github.com/mastodon/mastodon/pull/32143~~
 1. 🧘🏼 Eyeball swap - https://github.com/mastodon/mastodon/pull/22301
